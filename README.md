@@ -6,13 +6,13 @@
 
 One line, a horoscope for a programmer — under 160 characters. The line is the whole work: no build, nothing runs.
 
-The joke lands in three beats — the review, the damning quoted comment, and the twist that the author was you, fourteen months ago, at 4:47 a.m.
+The joke lands in three beats — a 4:59 p.m. typo fix, 12,000 customers emailed by 5:02, and the email itself, quoted word for word: 'test lol.'
 
 ## Entry
 
-> Today your code review ends with one comment: 'who wrote this?' It was you, 14 months ago, at 4:47 a.m.
+> Today at 4:59 p.m. you fix one typo on the website; by 5:02, 12,000 customers get your email: 'test lol.'
 
-(103 characters.)
+(105 characters.)
 
 ## Run
 
@@ -20,4 +20,4 @@ The joke lands in three beats — the review, the damning quoted comment, and th
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (mode 0644), with a length gate (under 160 characters) and a read-back check.
+Writes the line to `/output/entry.txt` (mode 0644), with a length gate (under 160 characters), a read-back check, and a mode check.
